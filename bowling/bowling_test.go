@@ -15,11 +15,6 @@ func TestBowlingScore(t *testing.T) {
 			38,
 		},
 		{
-			"all normal balls",
-			make([]int, 20),
-			0,
-		},
-		{
 			"single open frame",
 			[]int{4, 3},
 			7,
@@ -28,6 +23,11 @@ func TestBowlingScore(t *testing.T) {
 			"full frame",
 			[]int{5, 3, 10, 4, 6, 7, 2, 10, 3, 3, 10, 10, 2, 8, 10, 5, 3},
 			156,
+		},
+		{
+			"given ref frame in test doc",
+			[]int{5, 3, 10, 4, 6, 0, 0, 8, 1, 10, 10, 6, 3, 7, 2, 10, 10, 10},
+			140,
 		},
 	}
 
